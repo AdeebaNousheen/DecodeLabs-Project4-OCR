@@ -72,31 +72,32 @@ The improved preprocessing method exceeded the project's 80% confidence benchmar
 
 *Note: OCR confidence represents Tesseract's word-level confidence scores. It does not independently establish actual text recognition accuracy.*
 
+
 ### 📸 Project Screenshots & Visual Evidence
 
 **1. Original Input Image**
 
-
+![Original Input Image](DecodeLabs_Project4_OCR/OCR_Evidence%20-%201.jpeg)
 
 **2. Image Preprocessing**
 
-
+![Image Preprocessing](DecodeLabs_Project4_OCR/OCR_Evidence%20-2.jpeg)
 
 **3. Original OCR Extraction**
 
-
+![Original OCR Extraction](DecodeLabs_Project4_OCR/OCR_Evidence%20-3.jpeg)
 
 **4. Improved OCR Processing**
 
-
+![Improved OCR Processing](DecodeLabs_Project4_OCR/OCR_Evidence%20-%204%20.jpeg)
 
 **5. OCR Confidence Comparison**
 
-
+![OCR Confidence Comparison](DecodeLabs_Project4_OCR/OCR_Evidence%20-%205%20.jpeg)
 
 **6. Complete OCR Project Animation**
 
-
+![OCR Project Animation](DecodeLabs_Project4_OCR/OCR%20Evidence%20-6%20.gif)
 
 ### 📂 Repository Structure
 
